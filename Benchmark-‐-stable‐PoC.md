@@ -1,5 +1,3 @@
-# SVS Extension for PostgreSQL — Proof of Concept Benchmarks
-
 **Branch:** [stable-PoC](https://github.com/intel/SVS-Extension-for-PostgreSQL/commits/stable-PoC/)
 
 > Numbers on this page reflect the PoC build. Final released performance may differ somewhat due to productization overhead. See later benchmark pages in this series for updated results as the extension matures.
