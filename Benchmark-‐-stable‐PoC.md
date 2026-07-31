@@ -25,7 +25,7 @@ All configurations were tuned to comparable recall (~95%) so that QPS and latenc
 | Datasets | Cohere 1M (768 dimensions), OpenAI 500K (1536 dimensions) |
 | search_num_threads | 13 |
 
-**Index/search parameters** (tuned so all three configurations land at approximately the same recall of ~95%):
+**Index/search parameters**:
 
 | Cohere 1M (768D) | HNSW | SVS Vamana | SVS Vamana + LeanVec |
 |---|---|---|---|
