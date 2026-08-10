@@ -54,9 +54,9 @@ All configurations were tuned to comparable recall (~95%) so that QPS and latenc
 | 40 | 3,356 | 26.0 | 3,870 | 15.8 | 12,347 | 11.2 | 1.15x | 3.68x | 39% | 57% |
 | 50 | 3,328 | 35.9 | 3,988 | 18.8 | 12,178 | 14.6 | 1.20x | 3.66x | 48% | 59% |
 
-<img width="2044" height="1114" alt="image" src="https://github.com/user-attachments/assets/454ca749-53d3-4f3f-906b-22a4f7fe5703" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/454ca749-53d3-4f3f-906b-22a4f7fe5703" />
 
-<img width="2024" height="1104" alt="image" src="https://github.com/user-attachments/assets/ae385b5d-15b9-4e3d-81c5-e279d8ddc0a7" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/ae385b5d-15b9-4e3d-81c5-e279d8ddc0a7" />
 
 
 **Peak result:** up to **3.80x QPS** (at concurrency 5) and up to **70% latency improvement** (at concurrency 10) for SVS Vamana + LeanVec vs. HNSW.
@@ -74,9 +74,9 @@ Bare Vamana, with no compression at all, also outperforms HNSW at every concurre
 | 40 | 3,179 | 28.8 | 2,635 | 15.8 | 8,096 | 6.8 | 0.83x | 2.55x | 45% | 76% |
 | 50 | 3,061 | 43.5 | 2,684 | 18.8 | 8,753 | 8.0 | 0.88x | 2.86x | 57% | 82% |
 
-<img width="2044" height="1116" alt="image" src="https://github.com/user-attachments/assets/c9145b12-c549-4bfb-a72a-6a53441a6bcd" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/c9145b12-c549-4bfb-a72a-6a53441a6bcd" />
 
-<img width="2028" height="1098" alt="image" src="https://github.com/user-attachments/assets/6f6f632d-47b0-4b08-b0eb-1be101894268" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/6f6f632d-47b0-4b08-b0eb-1be101894268" />
 
 
 **Peak result:** up to **2.86x QPS** and up to **82% latency improvement** (both at concurrency 50) for SVS Vamana + LeanVec vs. HNSW.
