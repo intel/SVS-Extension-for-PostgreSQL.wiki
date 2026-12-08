@@ -49,6 +49,8 @@ All configurations were tuned to comparable recall (~95%) so that QPS and latenc
 
 ## Results: Cohere 1M (768D)
 
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d3825c86-e182-4fa4-8f84-74f74c3bf746" />
+
 | Concurrency | HNSW QPS | HNSW p99 (ms) | SVS Vamana QPS | SVS Vamana p99 (ms) | SVS Vamana + LeanVec QPS | SVS Vamana + LeanVec p99 (ms) | Vamana QPS vs. HNSW | Vamana+LeanVec QPS vs. HNSW | Vamana latency improvement | Vamana+LeanVec latency improvement |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 5 | 1,127 | 6.0 | 1,708 | 4.0 | 3,199 | 2.1 | 1.52x | 2.84x | 32% | 64% |
@@ -58,13 +60,13 @@ All configurations were tuned to comparable recall (~95%) so that QPS and latenc
 | 40 | 3,508 | 26.6 | 4,932 | 13.0 | 11,980 | 8.7 | 1.41x | 3.42x | 51% | 67% |
 | 50 | 3,486 | 34.0 | 5,159 | 15.7 | 13,241 | 11.0 | 1.48x | 3.80x | 54% | 68% |
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d3825c86-e182-4fa4-8f84-74f74c3bf746" />
-
 **Peak result:** up to **3.80x QPS** (at concurrency 50) and up to **69% latency improvement** (at concurrency 30) for SVS Vamana + LeanVec vs. HNSW.
 
 Bare Vamana, with no compression at all, outperforms HNSW at every concurrency level tested on this dataset (1.27x to 1.52x QPS, 32% to 54% lower p99 latency). The open source core alone is clearly ahead before any compression is applied.
 
 ## Results: OpenAI 500K (1536D)
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/3a9971f9-e3da-4726-9514-459832edc63d" />
 
 | Concurrency | HNSW QPS | HNSW p99 (ms) | SVS Vamana QPS | SVS Vamana p99 (ms) | SVS Vamana + LeanVec QPS | SVS Vamana + LeanVec p99 (ms) | Vamana QPS vs. HNSW | Vamana+LeanVec QPS vs. HNSW | Vamana latency improvement | Vamana+LeanVec latency improvement |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -74,8 +76,6 @@ Bare Vamana, with no compression at all, outperforms HNSW at every concurrency l
 | 30 | 3,897 | 15.0 | 3,728 | 11.8 | 9,810 | 9.3 | 0.96x | 2.52x | 21% | 38% |
 | 40 | 3,893 | 23.6 | 4,006 | 15.6 | 10,703 | 11.7 | 1.03x | 2.75x | 34% | 50% |
 | 50 | 3,864 | 33.4 | 4,233 | 18.3 | 11,628 | 13.6 | 1.10x | 3.01x | 45% | 59% |
-
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/3a9971f9-e3da-4726-9514-459832edc63d" />
 
 **Peak result:** up to **3.01x QPS** and up to **59% latency improvement** (both at concurrency 50) for SVS Vamana + LeanVec vs. HNSW.
 
